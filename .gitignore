@@ -1,0 +1,16 @@
+# Sensitive files / credentials / sessions
+credentials.json
+browser.json
+cookies.txt
+chrome_profile/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Editor swap files
+*.swp
+*.swo

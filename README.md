@@ -6,9 +6,9 @@ Voice-controlled YouTube Music assistant for Raspberry Pi 3. Listens for a wake 
 
 ## Files
 
-- `assistant.py` â€” Wake-word loop, speech recognition, and voice command routing.
-- `player.py` â€” `MusicPlayer` backed by Playwright (`/usr/bin/chromium`) and `ytmusicapi`.
-- `tones.py` â€” Synthesized WAV feedback cues (boot, wake, end, wait, ok, err, cancel, shutdown).
+- `assistant.py` - Wake-word loop, speech recognition, and voice command routing.
+- `player.py` - `MusicPlayer` backed by Playwright (`/usr/bin/chromium`) and `ytmusicapi`.
+- `tones.py` - Synthesized WAV feedback cues (boot, wake, end, wait, ok, err, cancel, shutdown).
 
 ## Setup
 
